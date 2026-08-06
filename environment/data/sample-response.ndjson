@@ -1,0 +1,3 @@
+{"resistor_id":42,"a":1003,"b":1041,"value":8350,"unit":"uS","temp_k":301,"alpha_ppm":3900,"state":"in_service"}
+{"resistor_id":58,"a":1003,"b":1088,"value":120000,"unit":"mohm","temp_k":295,"alpha_ppm":50,"state":"decommissioned"}
+{"resistor_id":66,"a":1004,"b":1012,"value":16,"unit":"mS","temp_k":333,"alpha_ppm":3900,"state":"in_service"}

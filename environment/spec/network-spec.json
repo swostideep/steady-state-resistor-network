@@ -1,0 +1,14 @@
+{
+  "bench_id": "en-bridge-7",
+  "reference_k": 293.15,
+  "iteration_count": 240,
+  "terminals": [
+    { "node": 1001, "potential_v": 5.0 },
+    { "node": 1121, "potential_v": 2.5 },
+    { "node": 1481, "potential_v": 0.0 }
+  ],
+  "sources": [
+    { "node": 1050, "current_a": 0.015 },
+    { "node": 1200, "current_a": -0.015 }
+  ]
+}
